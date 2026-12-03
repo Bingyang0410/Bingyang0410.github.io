@@ -4,11 +4,8 @@
 # research-area-2：暂放工业表面缺陷与三维异常检测研究。
 # research-area-3：暂放图像处理、知识图谱与推荐系统研究。
 - id: research-area-1
-  title_zh: "研究对象一（待命名）"
-  title_en: "Research area 1 (to be named)"
+  title_zh: "三维异常检测"
+  title_en: "3D-AD"
 - id: research-area-2
-  title_zh: "研究对象二（待命名）"
-  title_en: "Research area 2 (to be named)"
-- id: research-area-3
-  title_zh: "研究对象三（待命名）"
-  title_en: "Research area 3 (to be named)"
+  title_zh: "二维缺陷检测"
+  title_en: "2D-AD"
