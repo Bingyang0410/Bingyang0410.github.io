@@ -1,0 +1,13 @@
+{% comment %}
+  Keep every item in _data/news.json. Only the ten newest months are rendered.
+  Dates use the first day of each month for sorting; the page displays month precision.
+{% endcomment %}
+{% assign recent_news = site.data.news | sort: 'date' | reverse %}
+<span class="anchor" id="news"></span>
+<h1>{% if page.lang == 'en' %}News{% else %}最新动态{% endif %}</h1>
+<ul class="news-list">
+  {% for item in recent_news limit:10 %}
+  {% if page.lang == 'en' %}{% assign news_text = item.en %}{% else %}{% assign news_text = item.zh %}{% endif %}
+  <li><time datetime="{{ item.date | date: '%Y-%m' }}">{{ item.date | date: '%Y.%m' }}</time>: {{ news_text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
+  {% endfor %}
+</ul>

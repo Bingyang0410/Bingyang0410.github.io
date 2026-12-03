@@ -1,0 +1,54 @@
+{% assign publication_is_english = false %}
+{% if page.lang == 'en' %}{% assign publication_is_english = true %}{% endif %}
+<p class="publication-legend">
+  <span class="author-mark">#</span> {% if publication_is_english %}co-first author{% else %}共同第一作者{% endif %}
+  <span class="author-mark">*</span> {% if publication_is_english %}corresponding author{% else %}通讯作者{% endif %}
+</p>
+{% for group in site.data.publication_groups %}
+{% assign group_publications = site.data.publications | where: 'group', group.id %}
+{% if group_publications.size > 0 %}
+<section class="publication-group" aria-labelledby="{{ group.id }}">
+  <h2 class="pub-section-heading" id="{{ group.id }}">{% if publication_is_english %}{{ group.title_en | escape }}{% else %}{{ group.title_zh | escape }}{% endif %}</h2>
+  <div class="publication-list">
+    {% for paper in group_publications %}
+    <article class="publication-card" id="{{ paper.id }}">
+      <div class="publication-card__media">
+        {% if paper.image and paper.image != '' %}
+        <img src="{{ paper.image | relative_url }}" alt="{{ paper.title | escape }}" loading="lazy" decoding="async" width="480" height="300">
+        {% else %}
+        <div class="publication-card__placeholder">
+          <svg viewBox="0 0 64 48" width="64" height="48" fill="none" aria-hidden="true" focusable="false">
+            <rect x="5" y="5" width="54" height="38" rx="5" stroke="currentColor" stroke-width="2"></rect>
+            <circle cx="21" cy="17" r="4" stroke="currentColor" stroke-width="2"></circle>
+            <path d="M8 38l14-13 10 8 10-15 14 20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <span>{% if publication_is_english %}Paper figure coming soon{% else %}论文配图待补充{% endif %}</span>
+        </div>
+        {% endif %}
+      </div>
+      <div class="publication-card__body">
+        <h3 class="publication-card__title" lang="en">{{ paper.title | escape }}</h3>
+        <p class="publication-card__authors" lang="en">{{ paper.authors }}</p>
+        <p class="publication-card__venue"><span lang="en">{{ paper.venue }}{% if paper.year %}, {{ paper.year }}{% endif %}</span>{% if paper.status == 'under-review' %} · <span class="publication-status">{% if publication_is_english %}Under review{% else %}审稿中{% endif %}</span>{% endif %}</p>
+        <div class="publication-card__links">
+          {% if paper.paper_url and paper.paper_url != '' %}
+          <a class="publication-link" href="{{ paper.paper_url | escape }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-alt" aria-hidden="true"></i> {% if publication_is_english %}Paper{% else %}论文原文{% endif %}</a>
+          {% else %}
+          <span class="publication-link publication-link--pending"><i class="fas fa-file-alt" aria-hidden="true"></i> {% if publication_is_english %}Paper link pending{% else %}原文链接待补充{% endif %}</span>
+          {% endif %}
+          {% if paper.arxiv_url and paper.arxiv_url != '' %}
+          <a class="publication-link" href="{{ paper.arxiv_url | escape }}" target="_blank" rel="noopener noreferrer">arXiv</a>
+          {% endif %}
+          {% if paper.code_url and paper.code_url != '' %}
+          <a class="publication-link" href="{{ paper.code_url | escape }}" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> {% if paper.code_label == 'code-data' %}{% if publication_is_english %}Code / Data{% else %}代码 / 数据{% endif %}{% else %}{% if publication_is_english %}Code{% else %}代码仓库{% endif %}{% endif %}</a>
+          {% else %}
+          <span class="publication-link publication-link--pending"><i class="fab fa-github" aria-hidden="true"></i> {% if publication_is_english %}Code link pending{% else %}代码链接待补充{% endif %}</span>
+          {% endif %}
+        </div>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+{% endfor %}

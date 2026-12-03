@@ -1,16 +1,23 @@
 <div class="masthead">
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav">
-        <button><div class="navicon"></div></button>
+      <nav id="site-nav" class="greedy-nav" aria-label="{% if page.lang == 'en' %}Main navigation{% else %}主导航{% endif %}">
+        <button type="button" aria-expanded="false" aria-controls="navigation-overflow" aria-label="{% if page.lang == 'en' %}More navigation links{% else %}更多导航{% endif %}"><div class="navicon"></div></button>
         <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg masthead__menu-home-item"><a href="#about-me">Homepage</a></li>
+          <li class="masthead__menu-item masthead__menu-item--lg masthead__menu-home-item"><a href="#about-me" target="_self">{% if page.lang == 'en' %}Homepage{% else %}主页{% endif %}</a></li>
           {% for link in site.data.navigation.main %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
+            <li class="masthead__menu-item"><a href="{% if link.url contains '#' %}{{ link.url }}{% else %}{{ link.url | relative_url }}{% endif %}" target="{% if link.url contains '#' %}_self{% else %}_blank{% endif %}"{% unless link.url contains '#' %} rel="noopener noreferrer"{% endunless %}>{% if page.lang == 'en' %}{{ link.title }}{% else %}{{ link.title_zh }}{% endif %}</a></li>
           {% endfor %}
         </ul>
-        <ul class="hidden-links hidden"></ul>
+        <ul class="hidden-links hidden" id="navigation-overflow"></ul>
       </nav>
+      <div class="language-switch">
+        {% if page.lang == 'en' %}
+          <a href="{{ '/' | relative_url }}" lang="zh-CN" hreflang="zh-CN" target="_self" aria-label="切换到中文版">中文</a>
+        {% else %}
+          <a href="{{ '/en/' | relative_url }}" lang="en" hreflang="en" target="_self" aria-label="Switch to English">English</a>
+        {% endif %}
+      </div>
     </div>
   </div>
 </div>

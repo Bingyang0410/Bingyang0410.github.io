@@ -1,0 +1,112 @@
+[ 
+  {
+    "date": "2026-12-02",
+    "zh": "《一种基于元学习模型的陶瓷封装基板表面缺陷检测方法》专利获得第四届长三角高价值专利运营大赛金奖！",
+    "en": "The patent for A Method for Surface Defect Detection of Ceramic Packaging Substrate Based on Meta Learning Model has won the gold medal in the 4th Yangtze River Delta High Value Patent Operation Competition!"
+  },
+  {
+    "date": "2026-12-01",
+    "zh": "我们关于开放集三维异常检测的论文被 AAAI 2027 接收！",
+    "en": "Our paper addressed Open-set 3D-AD is accepted by AAAI 2027! The [dataset](https://huggingface.co/datasets/HanzheL/open-industry) is open now!"
+  },
+  {
+    "date": "2026-08-01",
+    "zh": "我们关于装备零部件三维异常检测的论文被 IEEE TCSVT 接收！",
+    "en": "Our paper addressed industrial equipment components 3D-AD is accepted by IEEE TCSVT!"
+  },
+  {
+    "date": "2026-06-01",
+    "zh": "我们关于集成电路领域跨模态检测的论文被 IECON 2026 接收！",
+    "en": "Our paper addressed cross-modal detection in IC field is accepted by IECON 2026!"
+  },
+  {
+    "date": "2026-05-01",
+    "zh": "我们关于集成电路领域零样本分类的论文被 Pattern Recognition 接收！",
+    "en": "Our paper addressed zero-shot classification in IC field is accepted by Pattern Recognition!"
+  },
+  {
+    "date": "2026-04-01",
+    "zh": "我们关于集成电路领域少样本分割的论文被 IEEE Transactions on Industrial Informatics 接收！",
+    "en": "Our paper addressed few-shot segmentation in IC field is accepted by IEEE Transactions on Industrial Informatics!"
+  },
+  {
+    "date": "2026-03-01",
+    "zh": "我受邀担任 Electronics 专刊客座编辑，欢迎相关领域专家学者投稿！",
+    "en": "I was invited to serve as a guest editor for a special issue of Electronics! We welcome contributions from experts and scholars!"
+  },
+  {
+    "date": "2026-02-01",
+    "zh": "我们关于工业检测中图像超分辨率的论文被 IEEE/ASME Transactions on Mechatronics 接收！",
+    "en": "Our paper addressed super resolution in industrial detection is accepted by IEEE/ASME Transactions on Mechatronics!"
+  },
+  {
+    "date": "2025-12-01",
+    "zh": "我们关于三维异常检测的[论文](https://arxiv.org/pdf/2511.13115v2)被 Pattern Recognition 接收！",
+    "en": "Our [paper](https://arxiv.org/pdf/2511.13115v2) addressed 3D-AD is accepted by Pattern Recognition!"
+  },
+  {
+    "date": "2025-11-01",
+    "zh": "我们关于集成电路封装基板三维分割的论文被 AAAI 2026 接收！论文提出的 [CPS3D-Seg](https://github.com/Bingyang0410/CPS3D-Seg) 是首个集成电路三维缺陷检测数据集！",
+    "en": "Our paper addressed Integrated circuits package substrate 3D segmentation is accepted by AAAI 2026! The new dataset [CPS3D-Seg](https://github.com/Bingyang0410/CPS3D-Seg) proposed in the paper is the first 3D defect detection dataset of integrated circuit!"
+  },
+  {
+    "date": "2025-09-01",
+    "zh": "我们的成果[陶瓷封装基板高精度视觉检测技术与应用](http://www.cainet.org.cn/xwzx/xhdt/art/2025/art_7c3cfa18f06f428f8c560b9dea833a25.html)荣获第十一届国际发明展览会金奖！",
+    "en": "Our achievement [high precision visual inspection technology and application of ceramic package substrate](http://www.cainet.org.cn/xwzx/xhdt/art/2025/art_7c3cfa18f06f428f8c560b9dea833a25.html) won the gold award of the 11th International Invention Exhibition!"
+  },
+  {
+    "date": "2025-08-01",
+    "zh": "我们的 CPS2D-AD 数据集入选国家数据局首批[高质量数据集典型案例](https://mp.weixin.qq.com/s/aMUeV_bZgoxM9Vd877vW-g)！",
+    "en": "Our dataset CPS2D-AD is selected into the first batch of [high-quality dataset cases](https://mp.weixin.qq.com/s/aMUeV_bZgoxM9Vd877vW-g) of the national data administration!"
+  },
+  {
+    "date": "2025-07-01",
+    "zh": "我们关于集成电路封装基板少样本分类的论文被 IECON 2025 接收！",
+    "en": "Our paper addressed Integrated circuits package substrate few-shot classification is accepted by IECON 2025!"
+  },
+  {
+    "date": "2025-06-01",
+    "zh": "我们关于[集成电路封装基板异常检测](https://openaccess.thecvf.com/content/ICCV2025/html/Yu_Anomaly_Detection_of_Integrated_Circuits_Package_Substrates_Using_the_Large_ICCV_2025_paper.html)的论文被 ICCV 2025 接收！论文提出的 CPS2D-AD 是当时全球规模最大的集成电路缺陷检测数据集！",
+    "en": "Our paper addressed [Integrated circuits package substrate anomaly detection](https://openaccess.thecvf.com/content/ICCV2025/html/Yu_Anomaly_Detection_of_Integrated_Circuits_Package_Substrates_Using_the_Large_ICCV_2025_paper.html) is accepted by ICCV 2025! The new dataset CPS2D-AD proposed in the paper is currently the largest integrated circuit defect detection dataset in the world!"
+  },
+  {
+    "date": "2025-03-01",
+    "zh": "我们关于[少样本金属表面分割](https://ieeexplore.ieee.org/abstract/document/10898041)的论文被 IEEE TIM 接收！",
+    "en": "Our paper addressed [Few-shot metal surface segmentation](https://ieeexplore.ieee.org/abstract/document/10898041) is accepted by IEEE TIM!"
+  },
+  {
+    "date": "2024-09-01",
+    "zh": "我们获得辽宁省重点研发计划项目资助，项目名称为**多模态工业产品表面缺陷检测大模型关键技术研究与应用**！",
+    "en": "We acquire the funding from the key research and development projects of Liaoning Province (**Research and Application of Key Technologies for Multi-modal Industrial Product Surface Defect Detection Large Model**)!"
+  },
+  {
+    "date": "2024-04-01",
+    "zh": "我们关于[可迁移推荐](https://ieeexplore.ieee.org/abstract/document/10491370/)的论文被 IEEE TKDE（CCF A）接收！",
+    "en": "Our paper addressed [Transferable recommendation](https://ieeexplore.ieee.org/abstract/document/10491370/) is accepted by IEEE TKDE (CCF A)!"
+  },
+  {
+    "date": "2024-03-01",
+    "zh": "我们关于[弱监督金属表面分割](https://ieeexplore.ieee.org/abstract/document/10483094/)的论文被 IEEE TIM 接收！",
+    "en": "Our paper addressed [Weakly-supervised metal surface segmentation](https://ieeexplore.ieee.org/abstract/document/10483094/) is accepted by IEEE TIM!"
+  },
+  {
+    "date": "2023-12-01",
+    "zh": "我们的工业表面缺陷检测视觉大模型 **Qing Que** 获得华为昇腾技术认证！",
+    "en": "Our large vision model for industrial surface defect detection **Qing Que** obtained Huawei Ascend Technology Certification!"
+  },
+  {
+    "date": "2023-05-01",
+    "zh": "我们获得中央高校基本科研业务费资助。",
+    "en": "We acquire the funding from the Fundamental Research Funds for the Central Universities."
+  },
+  {
+    "date": "2023-01-01",
+    "zh": "我们关于[实时金属表面分割](https://ieeexplore.ieee.org/abstract/document/10018467/)的论文被 IEEE TII 接收！",
+    "en": "Our paper addressed [Real-time metal surface segmentation](https://ieeexplore.ieee.org/abstract/document/10018467/) is accepted by IEEE TII!"
+  },
+  {
+    "date": "2022-08-01",
+    "zh": "我们关于[少样本金属表面分割](https://ieeexplore.ieee.org/abstract/document/9855496/)的论文被 IEEE TIM 接收！",
+    "en": "Our paper addressed [Few-shot metal surface segmentation](https://ieeexplore.ieee.org/abstract/document/9855496/) is accepted by IEEE TIM!"
+  }
+]

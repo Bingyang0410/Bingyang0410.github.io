@@ -8,6 +8,7 @@
 # Site Settings
 title                    : "Bingyang Guo"
 description              : "The best is yet come "
+description_zh           : "美好，仍在前方。"
 repository               : "Bingyang0410/Bingyang0410.github.io"
 google_scholar_stats_use_cdn : False
 
@@ -24,7 +25,9 @@ author:
   name             : "Bingyang Guo"
   avatar           : "images/Bingyang Guo.jpg"
   bio              : "Institute of AI for Industries, Chinese Academy of Sciences"
+  bio_zh           : "中国科学院工业人工智能研究所"
   location         : "Nanjing, China"
+  location_zh      : "中国·南京"
   employer         :
   pubmed           :
   googlescholar    : "https://scholar.google.com/citations?user=cKwKDe8AAAAJ&hl=zh-CN"
