@@ -43,8 +43,6 @@
           {% endif %}
           {% if paper.code_url and paper.code_url != '' %}
           <a class="publication-link" href="{{ paper.code_url | escape }}" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> {% if paper.code_label == 'code-data' %}{% if publication_is_english %}Code / Data{% else %}代码 / 数据{% endif %}{% else %}{% if publication_is_english %}Code{% else %}代码仓库{% endif %}{% endif %}</a>
-          {% else %}
-          <span class="publication-link publication-link--pending"><i class="fab fa-github" aria-hidden="true"></i> {% if publication_is_english %}Code link pending{% else %}代码链接待补充{% endif %}</span>
           {% endif %}
         </div>
       </div>

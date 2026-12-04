@@ -4,7 +4,7 @@
 
 - `image`：填写 `images/publications/your-paper.png`；留空时显示“论文配图待补充”。
 - `paper_url`：论文原文地址；`arxiv_url` 为可选的额外预印本链接。
-- `code_url`：对应论文的代码仓库地址；留空时显示不可点击的待补充标记。
+- `code_url`：对应论文的代码仓库地址；留空时不显示代码按钮或待补充标记，中英文页面同步生效。
 - `code_label`：通常为 `code`；包含代码与数据的仓库可用 `code-data`。
 - `group`：填写 `_data/publication_groups.yml` 中的分组 `id`。
 - `status`：在审稿使用 `under-review`；已发表的论文留空。
