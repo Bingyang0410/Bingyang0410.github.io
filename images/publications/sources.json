@@ -1,0 +1,296 @@
+[
+  {
+    "id": "c-pib1",
+    "title": "Open-Set Supervised 3D Anomaly Detection: An Industrial Dataset and a Generalisable Framework for Unknown Defects",
+    "image": "images/publications/c-pib1-fig1.webp",
+    "source_url": "https://arxiv.org/abs/2604.01171",
+    "pdf_url": "https://arxiv.org/pdf/2604.01171v3",
+    "paper_repository": "https://github.com/hzzzzzhappy/open-industry",
+    "page": 1,
+    "figure_label": "Figure 1",
+    "dimensions": [
+      1225,
+      554
+    ],
+    "bytes": 240464,
+    "status": "complete",
+    "extraction": "High-resolution render of original Figure 1 from official arXiv v3 PDF; whole diagram with embedded labels; caption excluded.",
+    "retrieved_at": "2026-12-03"
+  },
+  {
+    "id": "j-pub1",
+    "image": "images/publications/j-pub1-fig1.webp",
+    "source_url": "https://arxiv.org/abs/2511.03267",
+    "pdf_url": "https://arxiv.org/pdf/2511.03267",
+    "page": 1,
+    "figure_label": "Figure 1",
+    "dimensions": [
+      1209,
+      1080
+    ],
+    "bytes": 279782,
+    "status": "complete",
+    "extraction": "High-resolution rendering of the original PDF; entire Figure 1 including embedded labels; long caption excluded.",
+    "title": "IEC3D-AD: A 3D Dataset of Industrial Equipment Components for Unsupervised Point Cloud Anomaly Detection",
+    "retrieved_at": "2026-12-03"
+  },
+  {
+    "id": "j-pub2",
+    "status": "complete",
+    "image": "images/publications/j-pub2-fig1.webp",
+    "source_url": "https://www.sciencedirect.com/science/article/pii/S0031320326007764",
+    "figure_url": "https://ars.els-cdn.com/content/image/1-s2.0-S0031320326007764-gr1_lrg.jpg",
+    "figure_label": "Figure 1",
+    "page": null,
+    "dimensions": [
+      1400,
+      643
+    ],
+    "bytes": 117062,
+    "verification": "Publisher introduction explicitly identifies Fig. 1 as the zero-shot and generalized zero-shot pipeline. The gr1 image visually matches that description, with seen images/attributes and defect text on the left and ZSL/GZSL tasks on the right. Complete publisher figure retained; resized only.",
+    "retrieved_at": "2026-12-03",
+    "title": "EDNet: Zero-shot Classification for Ceramic Package Substrates Surface Defect with Embedding Diffusion Network"
+  },
+  {
+    "id": "j-pub3",
+    "status": "complete",
+    "image": "images/publications/j-pub3-fig1.webp",
+    "source_url": "https://ieeexplore.ieee.org/document/11449045/",
+    "doi": "10.1109/TMECH.2026.3667305",
+    "metadata_note": "Crossref DOI title is Hybrid-Space Interaction Network for Single-Image Super-Resolution in Industrial Intelligent Detection, which differs from the current homepage title. No user metadata changed.",
+    "retrieved_at": "2026-12-04",
+    "title": "Hybrid-space Interaction Network for Effective Single-Image Super-Resolution in Defect Detection",
+    "source_type": "user-provided-pdf",
+    "source_filename": "Hybrid-Space_Interaction_Network_for_Single-Image_Super-Resolution_in_Industrial_Intelligent_Detection.pdf",
+    "source_sha256": "84fef8db6a92d0a8dd303bb3007591ef56b9008bb6677efbbfd3f03866871c7f",
+    "page": 2,
+    "figure_label": "Figure 1",
+    "dimensions": [
+      1401,
+      1585
+    ],
+    "bytes": 248238,
+    "extraction": "Original PDF page and complete Figure 1 visually checked; figure body cropped with all subfigure labels retained, caption excluded.",
+    "crop_box_pdf_points": [
+      69,
+      66,
+      266,
+      289
+    ]
+  },
+  {
+    "id": "j-pub4",
+    "status": "complete",
+    "image": "images/publications/j-pub4-fig1.webp",
+    "source_url": "https://ieeexplore.ieee.org/document/11495250/",
+    "doi": "10.1109/TII.2026.3683147",
+    "metadata_note": "Crossref DOI title matches homepage title.",
+    "retrieved_at": "2026-12-04",
+    "title": "Dynamic Cross Characterization Network for Few-Shot IC Package Substrates Surface Defect Segmentation",
+    "source_type": "user-provided-pdf",
+    "source_filename": "Dynamic_Cross_Characterization_Network_for_Few-Shot_IC_Package_Substrates_Surface_Defect_Segmentation.pdf",
+    "source_sha256": "c79ff0be793ea745ddb1556baf907298d7abe5653ca325c0340f0d8961a09268",
+    "page": 1,
+    "figure_label": "Figure 1",
+    "dimensions": [
+      1401,
+      1438
+    ],
+    "bytes": 448270,
+    "extraction": "Original PDF page and complete Figure 1 visually checked; figure body cropped with all subfigure labels retained, caption excluded.",
+    "crop_box_pdf_points": [
+      312,
+      192,
+      541,
+      427
+    ]
+  },
+  {
+    "id": "c-pib2",
+    "image": "images/publications/c-pib2-fig1.webp",
+    "source_url": "https://arxiv.org/abs/2511.05853",
+    "pdf_url": "https://arxiv.org/pdf/2511.05853",
+    "page": 1,
+    "figure_label": "Figure 1",
+    "dimensions": [
+      1247,
+      605
+    ],
+    "bytes": 157294,
+    "status": "complete",
+    "extraction": "High-resolution rendering of the original PDF; entire Figure 1 including embedded labels; long caption excluded.",
+    "title": "Point Cloud Segmentation of Integrated Circuits Package Substrates Surface Defects Using Causal Inference: Dataset Construction and Methodology",
+    "retrieved_at": "2026-12-03"
+  },
+  {
+    "id": "j-pub5",
+    "image": "images/publications/j-pub5-fig1.webp",
+    "source_url": "https://arxiv.org/abs/2511.13115",
+    "pdf_url": "https://arxiv.org/pdf/2511.13115v2",
+    "page": 2,
+    "figure_label": "Figure 1",
+    "dimensions": [
+      1407,
+      1006
+    ],
+    "bytes": 265038,
+    "status": "complete",
+    "extraction": "High-resolution rendering of the original PDF; entire Figure 1 including embedded labels; long caption excluded.",
+    "title": "A Lightweight 3D Anomaly Detection Method with Rotationally Invariant Features",
+    "retrieved_at": "2026-12-03"
+  },
+  {
+    "id": "j-pub6",
+    "status": "complete",
+    "image": "images/publications/j-pub6-fig1.webp",
+    "source_url": "https://ieeexplore.ieee.org/document/10898041/",
+    "doi": "10.1109/TIM.2025.3544335",
+    "retrieved_at": "2026-12-04",
+    "title": "Background-weaken Generalization Network for Few-Shot Industrial Metal Defect Segmentation",
+    "source_type": "user-provided-pdf",
+    "source_filename": "Background-Weaken_Generalization_Network_for_Few-Shot_Industrial_Metal_Defect_Segmentation.pdf",
+    "source_sha256": "395d8b6a6526b1b886aef2c1f01f540c866397dc1bd3bfd3fcf00655b2920757",
+    "page": 1,
+    "figure_label": "Figure 1",
+    "dimensions": [
+      1401,
+      1316
+    ],
+    "bytes": 125858,
+    "extraction": "Original PDF page and complete Figure 1 visually checked; figure body cropped with all subfigure labels retained, caption excluded.",
+    "crop_box_pdf_points": [
+      313,
+      193,
+      559,
+      424
+    ]
+  },
+  {
+    "id": "c-pib3",
+    "image": "images/publications/c-pib3-fig1.webp",
+    "source_url": "https://openaccess.thecvf.com/content/ICCV2025/html/Yu_Anomaly_Detection_of_Integrated_Circuits_Package_Substrates_Using_the_Large_ICCV_2025_paper.html",
+    "pdf_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Yu_Anomaly_Detection_of_Integrated_Circuits_Package_Substrates_Using_the_Large_ICCV_2025_paper.pdf",
+    "page": 1,
+    "figure_label": "Figure 1",
+    "dimensions": [
+      1149,
+      807
+    ],
+    "bytes": 200226,
+    "status": "complete",
+    "extraction": "High-resolution rendering of the original PDF; entire Figure 1 including embedded labels; long caption excluded.",
+    "title": "Anomaly Detection of Integrated Circuits Package Substrates Using the Large Vision Model SAIC: Dataset Construction, Methodology, and Application",
+    "retrieved_at": "2026-12-03"
+  },
+  {
+    "id": "j-pub7",
+    "status": "complete",
+    "image": "images/publications/j-pub7-fig1.webp",
+    "source_url": "https://ieeexplore.ieee.org/document/10483094/",
+    "doi": "10.1109/TIM.2024.3382737",
+    "retrieved_at": "2026-12-04",
+    "title": "Dynamic Reasoning Network for Image-level Supervised Segmentation on Metal Surface Defect",
+    "source_type": "user-provided-pdf",
+    "source_filename": "06-Dynamic_Reasoning_Network_for_Image-Level_Supervised_Segmentation_on_Metal_Surface_Defect.pdf",
+    "source_sha256": "5353d734b8806c7d3d6e6a8b23c8dc3dc7e66a75722316cabc3a5c9a2830fca2",
+    "page": 2,
+    "figure_label": "Figure 1",
+    "dimensions": [
+      1501,
+      915
+    ],
+    "bytes": 61654,
+    "extraction": "Original PDF page and complete Figure 1 visually checked; figure body cropped with all subfigure labels retained, caption excluded.",
+    "crop_box_pdf_points": [
+      52.0,
+      52.0,
+      297.0,
+      201.3
+    ]
+  },
+  {
+    "id": "j-pub8",
+    "status": "complete",
+    "image": "images/publications/j-pub8-fig1.webp",
+    "source_url": "https://ieeexplore.ieee.org/document/10018467/",
+    "doi": "10.1109/TII.2022.3233674",
+    "retrieved_at": "2026-12-04",
+    "title": "SPEED: Semantic prior and extremely efficient dilated convolution network for real-time metal surface defects detection",
+    "source_type": "user-provided-pdf",
+    "source_filename": "03-SPEEDSemantic_Prior_and_Extremely_Efficient_Dilated_Convolution_Network_for_Real-Time_Metal_Surface_Defects_Detection.pdf",
+    "source_sha256": "7ba60dfded13d20da250ca52c4c0ff0bb809bac7383e3acb6a0092c954fbe10a",
+    "page": 1,
+    "figure_label": "Figure 1",
+    "dimensions": [
+      1501,
+      1148
+    ],
+    "bytes": 216050,
+    "extraction": "Original PDF page and complete Figure 1 visually checked; figure body cropped with all subfigure labels retained, caption excluded.",
+    "crop_box_pdf_points": [
+      329.2,
+      192.7,
+      531.9,
+      347.7
+    ]
+  },
+  {
+    "id": "j-pub9",
+    "status": "complete",
+    "image": "images/publications/j-pub9-fig1.webp",
+    "source_url": "https://ieeexplore.ieee.org/document/9855496/",
+    "doi": "10.1109/TIM.2022.3196447",
+    "retrieved_at": "2026-12-04",
+    "title": "Selective prototype network for few-shot metal surface defect segmentation",
+    "source_type": "user-provided-pdf",
+    "source_filename": "07-Selective_Prototype_Network_for_Few-Shot_Metal_Surface_Defect_Segmentation.pdf",
+    "source_sha256": "8e7c91747fec080b011318e9b5486f9a0aa55ea5a982dbb7d9891970065e4a1c",
+    "page": 1,
+    "figure_label": "Figure 1",
+    "dimensions": [
+      1501,
+      697
+    ],
+    "bytes": 69362,
+    "extraction": "Original PDF page and complete Figure 1 visually checked; figure body cropped with all subfigure labels retained, caption excluded.",
+    "crop_box_pdf_points": [
+      314.5,
+      177.8,
+      560.3,
+      291.9
+    ]
+  },
+  {
+    "id": "j-pub10",
+    "image": "images/publications/j-pub10-fig1.webp",
+    "source_url": "https://www.sciencedirect.com/science/article/pii/S1047320320301024",
+    "figure_url": "https://ars.els-cdn.com/content/image/1-s2.0-S1047320320301024-gr1_lrg.jpg",
+    "figure_label": "Figure 1",
+    "page": null,
+    "dimensions": [
+      1400,
+      1003
+    ],
+    "status": "complete",
+    "note": "Publisher public image asset gr1. Complete original figure preserved, resized for web.",
+    "title": "NERNet: Noise estimation and removal network for image denoising",
+    "retrieved_at": "2026-12-03"
+  },
+  {
+    "id": "u-pub1",
+    "image": "images/publications/u-pub1-fig1.webp",
+    "source_url": "https://www.researchsquare.com/article/rs-11314110/v1",
+    "pdf_url": "https://assets-eu.researchsquare.com/files/rs-11314110/v1_covered_1c568e6f-3677-4587-93b2-2ec1c9d093ec.pdf",
+    "figure_label": "Fig. 1",
+    "page": 5,
+    "printed_page": 3,
+    "dimensions": [
+      1400,
+      696
+    ],
+    "status": "complete",
+    "note": "Author public preprint v1; figure body cropped from rendered PDF, excluding caption. Paper title and authors verified.",
+    "title": "3D Anomaly Detection: Approaches, Benchmark, Challenges, and Prospects for Intelligent Manufacturing",
+    "retrieved_at": "2026-12-03"
+  }
+]

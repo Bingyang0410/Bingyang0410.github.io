@@ -10,7 +10,9 @@
 <section class="publication-group" aria-labelledby="{{ group.id }}">
   <h2 class="pub-section-heading" id="{{ group.id }}">{% if publication_is_english %}{{ group.title_en | escape }}{% else %}{{ group.title_zh | escape }}{% endif %}</h2>
   <div class="publication-list">
-    {% for paper in group_publications %}
+    {% assign publication_year_groups = group_publications | group_by: 'year' | sort: 'name' | reverse %}
+    {% for year_group in publication_year_groups %}
+    {% for paper in year_group.items %}
     <article class="publication-card" id="{{ paper.id }}">
       <div class="publication-card__media">
         {% if paper.image and paper.image != '' %}
@@ -47,6 +49,7 @@
         </div>
       </div>
     </article>
+    {% endfor %}
     {% endfor %}
   </div>
 </section>
