@@ -43,7 +43,7 @@
   },
   {
     "id": "j-pub3",
-    "group": "research-area-2",
+    "group": "research-area-3",
     "title": "Hybrid-space Interaction Network for Effective Single-Image Super-Resolution in Defect Detection",
     "authors": "Haoyuan Li, Ruiyun Yu*, <span class=\"author-highlight\">Bingyang Guo</span>, Bang An, Shi Zhen",
     "venue": "IEEE/ASME Transactions on Mechatronics <strong>(T-Mech)</strong>",
@@ -169,7 +169,7 @@
   },
   {
     "id": "j-pub10",
-    "group": "research-area-2",
+    "group": "research-area-3",
     "title": "NERNet: Noise estimation and removal network for image denoising",
     "authors": "<span class=\"author-highlight\">Bingyang Guo</span>, Kechen Song*, Hongwen Dong, Yunhui Yan*, Zhibiao Tu, Liu Zhu",
     "venue": "Journal of Visual Communication and Image Representation <strong>(JVCIR)</strong>",

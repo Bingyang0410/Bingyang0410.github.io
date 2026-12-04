@@ -7,5 +7,8 @@
   title_zh: "三维异常检测"
   title_en: "3D-AD"
 - id: research-area-2
-  title_zh: "二维缺陷检测"
+  title_zh: "二维异常检测"
   title_en: "2D-AD"
+- id: research-area-3
+  title_zh: "图像质量增强"
+  title_en: "Quality Enhancement"
